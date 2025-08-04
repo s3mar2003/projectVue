@@ -2,7 +2,7 @@
   "name": "vue-project",
   "version": "0.0.0",
   "private": true,
-  "homepage": "https://s3mar2003.github.io/vue-project/",
+  "homepage": "https://s3mar2003.github.io/projectVue/",
   "type": "module",
   "engines": {
     "node": "^20.19.0 || >=22.12.0"
