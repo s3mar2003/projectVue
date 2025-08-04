@@ -7,7 +7,7 @@ import tailwindcss from '@tailwindcss/vite'
 
 export default defineConfig({
    
-  base:'/vue-project/',     
+  base:'/projectVue/',     
 
   plugins: [
     vue(),
